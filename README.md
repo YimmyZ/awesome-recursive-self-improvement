@@ -122,6 +122,9 @@ Research that improves the software and inference-time system around a model whi
 - **EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle** — Distills interaction trajectories into reusable strategic principles, retrieves them online, and continually curates their measured utility.<br>
   `arXiv 2025` · [Paper](https://arxiv.org/abs/2510.16079) · [GitHub](https://github.com/Edaizi/EvolveR)
 
+- **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction (MixUA)** — Distills independent user-agent trajectories into lessons and assigns each one to a user-agent pair, user, agent, or global scope by whom it benefits and what it may disclose.<br>
+  `arXiv 2026` · [Paper](https://arxiv.org/abs/2611.10439)
+
 - **SPARKLE: A Structured and Plug-and-play Agentic Retrieval Policy for Adaptive RAG Models** — Trains an external proxy policy with RL to control retrieval while treating the retriever and task LLM as the environment.<br>
   `ACL 2026 · Long Paper` · [Paper](https://aclanthology.org/2026.acl-long.1793/) · [GitHub](https://github.com/jyfang6/sparkle)
 
